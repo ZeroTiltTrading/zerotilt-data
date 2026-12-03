@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03 07:00",
+ "updated": "2026-12-03 07:15",
  "live_since": "2026-11-01",
- "through": "2026-12-03 07:00",
+ "through": "2026-12-03 07:15",
  "stats": {
   "closed": 33,
   "sumR": 8.29,
   "wins": 12,
-  "running": 1
+  "running": 3
  },
  "v6_since": "2026-11-06 07:44",
  "trades": [
@@ -245,6 +245,19 @@
    "slot": 2
   },
   {
+   "coin": "BTC",
+   "setup": "Breakout",
+   "dir": "Short",
+   "entry_time": "2026-11-18 18:00",
+   "exit_time": "2026-11-19 05:06",
+   "entry": 62731.7,
+   "stop": 63539.96268339516,
+   "R": -1.05,
+   "why": "SL",
+   "ver": "v6",
+   "slot": 1
+  },
+  {
    "coin": "ETH",
    "setup": "Breakout",
    "dir": "Short",
@@ -261,12 +274,12 @@
    "coin": "BTC",
    "setup": "Breakout",
    "dir": "Short",
-   "entry_time": "2026-11-18 18:00",
-   "exit_time": "2026-11-19 05:06",
-   "entry": 62731.7,
-   "stop": 63539.96268339516,
-   "R": -1.05,
-   "why": "SL",
+   "entry_time": "2026-11-20 17:00",
+   "exit_time": "2026-11-21 14:36",
+   "entry": 59445.1,
+   "stop": 60591.434203211706,
+   "R": 1.47,
+   "why": "Partial profit + SL",
    "ver": "v6",
    "slot": 1
   },
@@ -279,19 +292,6 @@
    "entry": 0.9099,
    "stop": 0.9315734729879596,
    "R": -0.04,
-   "why": "Partial profit + SL",
-   "ver": "v6",
-   "slot": 1
-  },
-  {
-   "coin": "BTC",
-   "setup": "Breakout",
-   "dir": "Short",
-   "entry_time": "2026-11-20 17:00",
-   "exit_time": "2026-11-21 14:36",
-   "entry": 59445.1,
-   "stop": 60591.434203211706,
-   "R": 1.47,
    "why": "Partial profit + SL",
    "ver": "v6",
    "slot": 1
@@ -362,19 +362,6 @@
    "slot": 1
   },
   {
-   "coin": "ETH",
-   "setup": "Breakout",
-   "dir": "Short",
-   "entry_time": "2026-11-25 15:00",
-   "exit_time": "2026-11-25 16:01",
-   "entry": 1631.26,
-   "stop": 1657.5414244440174,
-   "R": -1.04,
-   "why": "SL",
-   "ver": "v6",
-   "slot": 1
-  },
-  {
    "coin": "XRP",
    "setup": "Breakout",
    "dir": "Short",
@@ -382,6 +369,19 @@
    "exit_time": "2026-11-25 16:01",
    "entry": 0.8941,
    "stop": 0.9086599946789262,
+   "R": -1.04,
+   "why": "SL",
+   "ver": "v6",
+   "slot": 1
+  },
+  {
+   "coin": "ETH",
+   "setup": "Breakout",
+   "dir": "Short",
+   "entry_time": "2026-11-25 15:00",
+   "exit_time": "2026-11-25 16:01",
+   "entry": 1631.26,
+   "stop": 1657.5414244440174,
    "R": -1.04,
    "why": "SL",
    "ver": "v6",
