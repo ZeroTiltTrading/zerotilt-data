@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04 14:00",
+ "updated": "2026-12-04 14:15",
  "live_since": "2026-11-01",
- "through": "2026-12-04 14:00",
+ "through": "2026-12-04 14:15",
  "stats": {
   "closed": 38,
   "sumR": 13.81,
@@ -422,7 +422,7 @@
    "entry": 60663.95,
    "stop": 62515.490000000005,
    "R": 2.64,
-   "why": "Trailing stop \u00b7 provisional",
+   "why": "Trailing stop",
    "ver": "v6",
    "slot": 2
   },
@@ -448,7 +448,7 @@
    "entry": 0.9565,
    "stop": 0.96526,
    "R": 3.93,
-   "why": "Target \u00b7 provisional",
+   "why": "Target",
    "ver": "v6",
    "slot": 2
   },
@@ -461,7 +461,7 @@
    "entry": 1582.69,
    "stop": 1610.3701985589482,
    "R": 1.46,
-   "why": "Partial profit + SL \u00b7 provisional",
+   "why": "Partial profit + SL",
    "ver": "v6",
    "slot": 1
   },
@@ -474,7 +474,7 @@
    "entry": 56795.7,
    "stop": 57632.17704102038,
    "R": 3.47,
-   "why": "Target \u00b7 provisional",
+   "why": "Target",
    "ver": "v6",
    "slot": 1
   },
@@ -487,7 +487,7 @@
    "entry": 53007.0,
    "stop": 54360.11969410098,
    "R": -1.02,
-   "why": "SL \u00b7 provisional",
+   "why": "SL",
    "ver": "v6",
    "slot": 1
   },
@@ -500,7 +500,7 @@
    "entry": 0.8791,
    "stop": 0.8951918974956266,
    "R": -1.03,
-   "why": "SL \u00b7 provisional",
+   "why": "SL",
    "ver": "v6",
    "slot": 1
   }
