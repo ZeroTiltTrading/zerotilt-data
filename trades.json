@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07 07:00",
+ "updated": "2026-12-07 07:30",
  "live_since": "2026-11-01",
- "through": "2026-12-07 07:00",
+ "through": "2026-12-07 07:30",
  "stats": {
   "closed": 41,
   "sumR": 10.78,
   "wins": 15,
-  "running": 2
+  "running": 3
  },
  "v6_since": "2026-11-06 07:44",
  "trades": [
@@ -362,19 +362,6 @@
    "slot": 1
   },
   {
-   "coin": "XRP",
-   "setup": "Breakout",
-   "dir": "Short",
-   "entry_time": "2026-11-25 15:00",
-   "exit_time": "2026-11-25 16:01",
-   "entry": 0.8941,
-   "stop": 0.9086599946789262,
-   "R": -1.04,
-   "why": "SL",
-   "ver": "v6",
-   "slot": 1
-  },
-  {
    "coin": "ETH",
    "setup": "Breakout",
    "dir": "Short",
@@ -382,6 +369,19 @@
    "exit_time": "2026-11-25 16:01",
    "entry": 1631.26,
    "stop": 1657.5414244440174,
+   "R": -1.04,
+   "why": "SL",
+   "ver": "v6",
+   "slot": 1
+  },
+  {
+   "coin": "XRP",
+   "setup": "Breakout",
+   "dir": "Short",
+   "entry_time": "2026-11-25 15:00",
+   "exit_time": "2026-11-25 16:01",
+   "entry": 0.8941,
+   "stop": 0.9086599946789262,
    "R": -1.04,
    "why": "SL",
    "ver": "v6",
@@ -505,13 +505,13 @@
    "slot": 1
   },
   {
-   "coin": "BTC",
+   "coin": "XRP",
    "setup": "Rebound",
    "dir": "Long",
    "entry_time": "2026-12-04 23:50",
    "exit_time": "2026-12-05 00:07",
-   "entry": 45916.4,
-   "stop": 43619.344999999994,
+   "entry": 0.724,
+   "stop": 0.6878,
    "R": -1.01,
    "why": "SL",
    "ver": "v6",
@@ -531,13 +531,13 @@
    "slot": 1
   },
   {
-   "coin": "XRP",
+   "coin": "BTC",
    "setup": "Rebound",
    "dir": "Long",
    "entry_time": "2026-12-04 23:50",
    "exit_time": "2026-12-05 00:07",
-   "entry": 0.724,
-   "stop": 0.6878,
+   "entry": 45916.4,
+   "stop": 43619.344999999994,
    "R": -1.01,
    "why": "SL",
    "ver": "v6",
