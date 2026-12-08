@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08 07:00",
+ "updated": "2026-12-08 07:30",
  "live_since": "2026-11-01",
- "through": "2026-12-08 07:00",
+ "through": "2026-12-08 07:30",
  "stats": {
-  "closed": 42,
-  "sumR": 9.76,
-  "wins": 15,
-  "running": 3
+  "closed": 43,
+  "sumR": 9.88,
+  "wins": 16,
+  "running": 2
  },
  "v6_since": "2026-11-06 07:44",
  "trades": [
@@ -284,19 +284,6 @@
    "slot": 1
   },
   {
-   "coin": "BTC",
-   "setup": "Breakout",
-   "dir": "Short",
-   "entry_time": "2026-11-20 17:00",
-   "exit_time": "2026-11-21 14:36",
-   "entry": 59445.1,
-   "stop": 60591.434203211706,
-   "R": 1.47,
-   "why": "Partial profit + SL",
-   "ver": "v6",
-   "slot": 1
-  },
-  {
    "coin": "ETH",
    "setup": "Breakout",
    "dir": "Short",
@@ -305,6 +292,19 @@
    "entry": 1654.33,
    "stop": 1695.1138076138443,
    "R": -0.03,
+   "why": "Partial profit + SL",
+   "ver": "v6",
+   "slot": 1
+  },
+  {
+   "coin": "BTC",
+   "setup": "Breakout",
+   "dir": "Short",
+   "entry_time": "2026-11-20 17:00",
+   "exit_time": "2026-11-21 14:36",
+   "entry": 59445.1,
+   "stop": 60591.434203211706,
+   "R": 1.47,
    "why": "Partial profit + SL",
    "ver": "v6",
    "slot": 1
@@ -505,6 +505,19 @@
    "slot": 1
   },
   {
+   "coin": "ETH",
+   "setup": "Rebound",
+   "dir": "Long",
+   "entry_time": "2026-12-04 23:50",
+   "exit_time": "2026-12-05 00:07",
+   "entry": 1406.34,
+   "stop": 1336.0134999999998,
+   "R": -1.01,
+   "why": "SL",
+   "ver": "v6",
+   "slot": 1
+  },
+  {
    "coin": "XRP",
    "setup": "Rebound",
    "dir": "Long",
@@ -531,19 +544,6 @@
    "slot": 1
   },
   {
-   "coin": "ETH",
-   "setup": "Rebound",
-   "dir": "Long",
-   "entry_time": "2026-12-04 23:50",
-   "exit_time": "2026-12-05 00:07",
-   "entry": 1406.34,
-   "stop": 1336.0134999999998,
-   "R": -1.01,
-   "why": "SL",
-   "ver": "v6",
-   "slot": 1
-  },
-  {
    "coin": "XRP",
    "setup": "Structure",
    "dir": "Short",
@@ -553,6 +553,19 @@
    "stop": 0.8031699999999999,
    "R": -1.02,
    "why": "SL \u00b7 provisional",
+   "ver": "v6",
+   "slot": 2
+  },
+  {
+   "coin": "BTC",
+   "setup": "Structure",
+   "dir": "Short",
+   "entry_time": "2026-12-07 07:18",
+   "exit_time": "2026-12-08 07:18",
+   "entry": 48219.65,
+   "stop": 53686.07,
+   "R": 0.12,
+   "why": "No progress 24h \u00b7 provisional",
    "ver": "v6",
    "slot": 2
   }
