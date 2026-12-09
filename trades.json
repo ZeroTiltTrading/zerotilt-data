@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09 15:00",
+ "updated": "2026-12-09 15:45",
  "live_since": "2026-11-01",
- "through": "2026-12-09 15:00",
+ "through": "2026-12-09 15:45",
  "stats": {
-  "closed": 44,
-  "sumR": 8.85,
+  "closed": 45,
+  "sumR": 7.82,
   "wins": 16,
-  "running": 2
+  "running": 1
  },
  "v6_since": "2026-11-06 07:44",
  "trades": [
@@ -271,19 +271,6 @@
    "slot": 1
   },
   {
-   "coin": "XRP",
-   "setup": "Breakout",
-   "dir": "Short",
-   "entry_time": "2026-11-20 17:00",
-   "exit_time": "2026-11-21 14:51",
-   "entry": 0.9099,
-   "stop": 0.9315734729879596,
-   "R": -0.04,
-   "why": "Partial profit + SL",
-   "ver": "v6",
-   "slot": 1
-  },
-  {
    "coin": "ETH",
    "setup": "Breakout",
    "dir": "Short",
@@ -292,6 +279,19 @@
    "entry": 1654.33,
    "stop": 1695.1138076138443,
    "R": -0.03,
+   "why": "Partial profit + SL",
+   "ver": "v6",
+   "slot": 1
+  },
+  {
+   "coin": "XRP",
+   "setup": "Breakout",
+   "dir": "Short",
+   "entry_time": "2026-11-20 17:00",
+   "exit_time": "2026-11-21 14:51",
+   "entry": 0.9099,
+   "stop": 0.9315734729879596,
+   "R": -0.04,
    "why": "Partial profit + SL",
    "ver": "v6",
    "slot": 1
@@ -566,6 +566,19 @@
    "stop": 53686.07,
    "R": 0.12,
    "why": "No progress 24h",
+   "ver": "v6",
+   "slot": 2
+  },
+  {
+   "coin": "XRP",
+   "setup": "Structure",
+   "dir": "Short",
+   "entry_time": "2026-12-07 16:38",
+   "exit_time": "2026-12-09 15:43",
+   "entry": 0.80045,
+   "stop": 0.81875,
+   "R": -1.03,
+   "why": "SL \u00b7 provisional",
    "ver": "v6",
    "slot": 2
   },
