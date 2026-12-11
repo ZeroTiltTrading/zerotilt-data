@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11 16:15",
+ "updated": "2026-12-11 16:45",
  "live_since": "2026-11-01",
- "through": "2026-12-11 16:15",
+ "through": "2026-12-11 16:45",
  "stats": {
-  "closed": 45,
-  "sumR": 7.82,
+  "closed": 46,
+  "sumR": 6.78,
   "wins": 16,
-  "running": 6
+  "running": 5
  },
  "v6_since": "2026-11-06 07:44",
  "trades": [
@@ -594,6 +594,19 @@
    "why": "SL",
    "ver": "v6",
    "slot": 2
+  },
+  {
+   "coin": "BTC",
+   "setup": "Breakout",
+   "dir": "Short",
+   "entry_time": "2026-12-11 16:00",
+   "exit_time": "2026-12-11 16:35",
+   "entry": 45705.0,
+   "stop": 46482.523342018045,
+   "R": -1.04,
+   "why": "SL \u00b7 provisional",
+   "ver": "v6",
+   "slot": 1
   }
  ]
 }
