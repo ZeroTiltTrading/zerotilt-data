@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16 09:00",
+ "updated": "2026-12-16 10:00",
  "live_since": "2026-11-01",
- "through": "2026-12-16 09:00",
+ "through": "2026-12-16 10:00",
  "stats": {
   "closed": 52,
   "sumR": 7.46,
@@ -656,7 +656,7 @@
    "entry": 48201.2,
    "stop": 49191.44,
    "R": 2.27,
-   "why": "Trailing stop \u00b7 provisional",
+   "why": "Trailing stop",
    "ver": "v6",
    "slot": 2
   },
@@ -669,7 +669,7 @@
    "entry": 0.7432,
    "stop": 0.7544464470756054,
    "R": -1.04,
-   "why": "SL \u00b7 provisional",
+   "why": "SL",
    "ver": "v6",
    "slot": 1
   },
@@ -682,7 +682,7 @@
    "entry": 1374.85,
    "stop": 1401.1517280164203,
    "R": -1.03,
-   "why": "SL \u00b7 provisional",
+   "why": "SL",
    "ver": "v6",
    "slot": 1
   }
