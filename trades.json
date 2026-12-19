@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19 15:00",
+ "updated": "2026-12-19 15:30",
  "live_since": "2026-11-01",
- "through": "2026-12-19 15:00",
+ "through": "2026-12-19 15:30",
  "stats": {
   "closed": 58,
   "sumR": 6.02,
   "wins": 20,
-  "running": 0
+  "running": 1
  },
  "v6_since": "2026-11-06 07:44",
  "trades": [
@@ -505,19 +505,6 @@
    "slot": 1
   },
   {
-   "coin": "ETH",
-   "setup": "Rebound",
-   "dir": "Long",
-   "entry_time": "2026-12-04 23:50",
-   "exit_time": "2026-12-05 00:07",
-   "entry": 1406.34,
-   "stop": 1336.0134999999998,
-   "R": -1.01,
-   "why": "SL",
-   "ver": "v6",
-   "slot": 1
-  },
-  {
    "coin": "BTC",
    "setup": "Rebound",
    "dir": "Long",
@@ -525,6 +512,19 @@
    "exit_time": "2026-12-05 00:07",
    "entry": 45916.4,
    "stop": 43619.344999999994,
+   "R": -1.01,
+   "why": "SL",
+   "ver": "v6",
+   "slot": 1
+  },
+  {
+   "coin": "ETH",
+   "setup": "Rebound",
+   "dir": "Long",
+   "entry_time": "2026-12-04 23:50",
+   "exit_time": "2026-12-05 00:07",
+   "entry": 1406.34,
+   "stop": 1336.0134999999998,
    "R": -1.01,
    "why": "SL",
    "ver": "v6",
