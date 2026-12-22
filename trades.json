@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22 21:30",
+ "updated": "2026-12-22 21:45",
  "live_since": "2026-11-01",
- "through": "2026-12-22 21:30",
+ "through": "2026-12-22 21:45",
  "stats": {
   "closed": 61,
   "sumR": 13.64,
   "wins": 23,
-  "running": 1
+  "running": 2
  },
  "v6_since": "2026-11-06 07:44",
  "trades": [
@@ -635,14 +635,14 @@
    "slot": 2
   },
   {
-   "coin": "XRP",
+   "coin": "ETH",
    "setup": "Breakout",
    "dir": "Short",
    "entry_time": "2026-12-11 16:00",
    "exit_time": "2026-12-11 16:53",
-   "entry": 0.7611,
-   "stop": 0.7735071997649478,
-   "R": -1.04,
+   "entry": 1414.13,
+   "stop": 1440.1051813360114,
+   "R": -1.03,
    "why": "SL",
    "ver": "v6",
    "slot": 1
@@ -661,14 +661,14 @@
    "slot": 1
   },
   {
-   "coin": "ETH",
+   "coin": "XRP",
    "setup": "Breakout",
    "dir": "Short",
    "entry_time": "2026-12-11 16:00",
    "exit_time": "2026-12-11 16:53",
-   "entry": 1414.13,
-   "stop": 1440.1051813360114,
-   "R": -1.03,
+   "entry": 0.7611,
+   "stop": 0.7735071997649478,
+   "R": -1.04,
    "why": "SL",
    "ver": "v6",
    "slot": 1
