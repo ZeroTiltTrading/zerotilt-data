@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25 23:00",
+ "updated": "2026-12-25 23:15",
  "live_since": "2026-11-01",
- "through": "2026-12-25 23:00",
+ "through": "2026-12-25 23:15",
  "stats": {
   "closed": 66,
   "sumR": 8.55,
   "wins": 23,
-  "running": 1
+  "running": 2
  },
  "v6_since": "2026-11-06 07:44",
  "trades": [
