@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26 09:00",
+ "updated": "2026-12-26 09:15",
  "live_since": "2026-11-01",
- "through": "2026-12-26 09:00",
+ "through": "2026-12-26 09:15",
  "stats": {
   "closed": 66,
   "sumR": 8.55,
@@ -864,7 +864,7 @@
    "entry": 1572.725,
    "stop": 1610.507,
    "R": -1.02,
-   "why": "SL \u00b7 provisional",
+   "why": "SL",
    "ver": "v6",
    "slot": 2
   }
